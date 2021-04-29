@@ -9,5 +9,6 @@
 - [API](https://github.com/Santa-Application/App/wiki/FrontEnd-API--)
 
 3. Project Logs
-- []()
-- []()
+- [2021-04-19](https://github.com/Santa-Application/App/wiki/2021-04-19)
+
+4. Ending Phase1
