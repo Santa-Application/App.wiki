@@ -7,3 +7,7 @@
 - [프로젝트 구조도](https://github.com/Santa-Application/App/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0%EB%8F%84)
 - [Redux Thunk 데이터 흐름도](https://github.com/Santa-Application/App/wiki/Redux-Thunk-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84%EB%8F%84)
 - [API](https://github.com/Santa-Application/App/wiki/FrontEnd-API--)
+
+3. Project Logs
+- []()
+- []()
